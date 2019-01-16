@@ -25,7 +25,6 @@
 | views          | integer   | not null, indexed                         |
 | likes          | integer   | not null                                  |
 | dislikes       | integer   | not null                                  |
-| num_plays      | integer   | not null                                  |
 | captions_url   | string    | url to captions file                      |
 | record_date    | datetime  |                                           |
 | license        | string    |                                           |
