@@ -3,6 +3,7 @@
 ## 1. Hosted on Heroku
 
 ## 2. User Sign Up and Authorization:
+
 Users can:
 
 * sign up
@@ -12,7 +13,15 @@ Users can:
 
 ## 3. Upload and View Video
 
+* Upload video files
+* Go to individual video show pages
+* Play videos on their individual show pages
+
 ## 4. Comment
+
+* Write comments on any video page
+* Can edit comments
+* Can delete comments
 
 ## 5. Like/Dislike Comments and Videos
 
