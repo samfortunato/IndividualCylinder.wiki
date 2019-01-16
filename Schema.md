@@ -34,6 +34,15 @@
 | created_at     | datetime  | not null                                  |
 | updated_at     | datetime  | not null                                  |
 
+## `categories`
+
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null, indexed     |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
 ## `video_likes`
 
 | Column Name     | Data Type | Details                                      |
