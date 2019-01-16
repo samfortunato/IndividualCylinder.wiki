@@ -100,3 +100,15 @@ _(joins table: users/channels)_
 | creator_id  | integer   | not null, indexed, foreign key (to users) |
 | created_at  | datetime  | not null                                  |
 | updated_at  | datetime  | not null                                  |
+
+## `playlist_videos`
+
+_(joins table: playlists/videos)_
+
+| Column Name | Data Type | Details                                       |
+|-------------|-----------|-----------------------------------------------|
+| id          | integer   | not null, primary key                         |
+| playlist_id | integer   | not null, indexed, foreign key (to playlists) |
+| video_id    | integer   | not null, indexed, foreign key (to videos)    |
+| created_at  | datetime  | not null                                      |
+| updated_at  | datetime  | not null                                      |
