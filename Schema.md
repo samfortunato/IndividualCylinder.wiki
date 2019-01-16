@@ -35,3 +35,9 @@
 | updated_at     | datetime  | not null                                  |
 
 ## `video_likes`
+
+| Column Name | Data Type | Details                           |
+|-------------|-----------|-----------------------------------|
+| id          | integer   | not null, primary key             |
+| user_id     | integer   | not null, foreign key (to users)  |
+| video_id    | integer   | not null, foreign key (to videos) |
