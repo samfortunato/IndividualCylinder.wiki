@@ -81,8 +81,8 @@
 | created_at      | datetime  | not null                                  |
 | updated_at      | datetime  | not null                                  |
 
-## `subscriptions` (joins table: users/channels)
-
+## `subscriptions`
+_(joins table: users/channels)_
 
 | Column Name | Data Type | Details                                      |
 |-------------|-----------|----------------------------------------------|
