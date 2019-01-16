@@ -90,7 +90,22 @@
 | created_at      | datetime  | not null                                  |
 | updated_at      | datetime  | not null                                  |
 
+## `featured_channels`
+
+_(joins table: channels/channels)_
+
+Channels can "feature" (link to) other channels on their channel page.
+
+| Column Name         | Data Type | Details                                      |
+|---------------------|-----------|----------------------------------------------|
+| id                  | integer   | not null, primary key                        |
+| host_channel_id     | integer   | not null, indexed, foreign key (to channels) |
+| featured_channel_id | integer   | not null, indexed, foreign key (to channels) |
+| created_at          | datetime  | not null                                     |
+| updated_at          | datetime  | not null                                     |
+
 ## `subscriptions`
+
 _(joins table: users/channels)_
 
 | Column Name | Data Type | Details                                      |
