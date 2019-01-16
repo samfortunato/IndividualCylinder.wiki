@@ -33,3 +33,5 @@
 | allow_embed    | boolean   | default: true                             |
 | created_at     | datetime  | not null                                  |
 | updated_at     | datetime  | not null                                  |
+
+## `video_likes`
