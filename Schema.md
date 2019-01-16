@@ -55,3 +55,17 @@
 | comment_was_liked | boolean   | not null; true === liked, false === disliked |
 | created_at        | datetime  | not null                                     |
 | updated_at        | datetime  | not null                                     |
+
+## `comments`
+
+| Column Name | Data Type | Details                                    |
+|-------------|-----------|--------------------------------------------|
+| id          | integer   | not null, primary key                      |
+| reply_id    | integer   | foreign key (to comments)                  |
+| user_id     | integer   | not null, indexed, foreign key (to users)  |
+| video_id    | integer   | not null, indexed, foreign key (to videos) |
+| body        | text      | not null                                   |
+| upvotes     | integer   | not null                                   |
+| downvotes   | integer   | not null                                   |
+| created_at  | datetime  | not null                                   |
+| updated_at  | datetime  | not null                                   |
