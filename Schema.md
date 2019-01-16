@@ -19,7 +19,7 @@
 | title          | string    | not null, indexed                         |
 | description    | text      |                                           |
 | video_file_url | string    | not null, indexed; url to video file      |
-| video_page_url | string    | not null, indexed; url slug to video page |
+| video_thumbnail_url | string    | not null, indexed; url to video thumbnail |
 | uploader_id    | integer   | not null, indexed, foreign key (to users) |
 | category_id    | integer   | indexed, foreign key (to categories)      |
 | views          | integer   | not null, indexed                         |
@@ -42,27 +42,17 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-## `video_likes`
+## `likes`
 
 | Column Name     | Data Type | Details                                      |
 |-----------------|-----------|----------------------------------------------|
 | id              | integer   | not null, primary key                        |
 | user_id         | integer   | not null, foreign key (to users)             |
+| like_type       | string    | not null                                     |
 | video_id        | integer   | not null, foreign key (to videos)            |
 | video_was_liked | boolean   | not null; true === liked, false === disliked |
 | created_at      | datetime  | not null                                     |
 | updated_at      | datetime  | not null                                     |
-
-## `comment_likes`
-
-| Column Name       | Data Type | Details                                      |
-|-------------------|-----------|----------------------------------------------|
-| id                | integer   | not null, primary key                        |
-| user_id           | integer   | not null, foreign key (to users)             |
-| comment_id        | integer   | not null, foreign key (to comments)          |
-| comment_was_liked | boolean   | not null; true === liked, false === disliked |
-| created_at        | datetime  | not null                                     |
-| updated_at        | datetime  | not null                                     |
 
 ## `comments`
 
