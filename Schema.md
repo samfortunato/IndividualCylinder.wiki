@@ -10,3 +10,26 @@
 | profile_picture_url | string    | url to image              |
 | created_at          | datetime  | not null                  |
 | updated_at          | datetime  | not null                  |
+
+## `videos`
+
+| Column Name    | Data Type | Details                                   |
+|----------------|-----------|-------------------------------------------|
+| id             | integer   | not null, primary key                     |
+| title          | string    | not null, indexed                         |
+| description    | text      |                                           |
+| video_file_url | string    | not null, indexed; url to video file      |
+| video_page_url | string    | not null, indexed; url to video page      |
+| uploader_id    | integer   | not null, indexed, foreign key (to users) |
+| category_id    | integer   | indexed, foreign key (to categories)      |
+| views          | integer   | not null, indexed                         |
+| likes          | integer   | not null                                  |
+| dislikes       | integer   | not null                                  |
+| num_plays      | integer   | not null                                  |
+| captions_url   | string    | url to captions file                      |
+| record_date    | datetime  |                                           |
+| license        | string    |                                           |
+| language       | string    |                                           |
+| allow_embed    | boolean   | default: true                             |
+| created_at     | datetime  | not null                                  |
+| updated_at     | datetime  | not null                                  |
