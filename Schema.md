@@ -36,10 +36,22 @@
 
 ## `video_likes`
 
-| Column Name | Data Type | Details                           |
-|-------------|-----------|-----------------------------------|
-| id          | integer   | not null, primary key             |
-| user_id     | integer   | not null, foreign key (to users)  |
-| video_id    | integer   | not null, foreign key (to videos) |
-| created_at  | datetime  | not null                          |
-| updated_at  | datetime  | not null                          |
+| Column Name     | Data Type | Details                                      |
+|-----------------|-----------|----------------------------------------------|
+| id              | integer   | not null, primary key                        |
+| user_id         | integer   | not null, foreign key (to users)             |
+| video_id        | integer   | not null, foreign key (to videos)            |
+| video_was_liked | boolean   | not null; true === liked, false === disliked |
+| created_at      | datetime  | not null                                     |
+| updated_at      | datetime  | not null                                     |
+
+## `comment_likes`
+
+| Column Name       | Data Type | Details                                      |
+|-------------------|-----------|----------------------------------------------|
+| id                | integer   | not null, primary key                        |
+| user_id           | integer   | not null, foreign key (to users)             |
+| comment_id        | integer   | not null, foreign key (to comments)          |
+| comment_was_liked | boolean   | not null; true === liked, false === disliked |
+| created_at        | datetime  | not null                                     |
+| updated_at        | datetime  | not null                                     |
