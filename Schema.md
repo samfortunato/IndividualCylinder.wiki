@@ -91,3 +91,12 @@ _(joins table: users/channels)_
 | channel_id  | integer   | not null, indexed, foreign key (to channels) |
 | created_at  | datetime  | not null                                     |
 | updated_at  | datetime  | not null                                     |
+
+## `playlists`
+
+| Column Name | Data Type | Details                                   |
+|-------------|-----------|-------------------------------------------|
+| id          | integer   | not null, primary key                     |
+| creator_id  | integer   | not null, indexed, foreign key (to users) |
+| created_at  | datetime  | not null                                  |
+| updated_at  | datetime  | not null                                  |
