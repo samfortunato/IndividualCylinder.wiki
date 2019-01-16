@@ -19,7 +19,7 @@
 | title          | string    | not null, indexed                         |
 | description    | text      |                                           |
 | video_file_url | string    | not null, indexed; url to video file      |
-| video_page_url | string    | not null, indexed; url to video page      |
+| video_page_url | string    | not null, indexed; url slug to video page |
 | uploader_id    | integer   | not null, indexed, foreign key (to users) |
 | category_id    | integer   | indexed, foreign key (to categories)      |
 | views          | integer   | not null, indexed                         |
