@@ -80,3 +80,14 @@
 | channel_art_url | string    | channel banner art URL                    |
 | created_at      | datetime  | not null                                  |
 | updated_at      | datetime  | not null                                  |
+
+## `subscriptions` (joins table: users/channels)
+
+
+| Column Name | Data Type | Details                                      |
+|-------------|-----------|----------------------------------------------|
+| id          | integer   | not null, primary key                        |
+| user_id     | integer   | not null, indexed, foreign key (to users)    |
+| channel_id  | integer   | not null, indexed, foreign key (to channels) |
+| created_at  | datetime  | not null                                     |
+| updated_at  | datetime  | not null                                     |
