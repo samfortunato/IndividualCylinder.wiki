@@ -69,3 +69,14 @@
 | downvotes   | integer   | not null                                   |
 | created_at  | datetime  | not null                                   |
 | updated_at  | datetime  | not null                                   |
+
+## `channels`
+
+| Column Name     | Data Type | Details                                   |
+|-----------------|-----------|-------------------------------------------|
+| id              | integer   | not null, primary key                     |
+| owner_id        | integer   | not null, indexed, foreign key (to users) |
+| description     | text      |                                           |
+| channel_art_url | string    | channel banner art URL                    |
+| created_at      | datetime  | not null                                  |
+| updated_at      | datetime  | not null                                  |
