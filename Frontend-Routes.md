@@ -12,7 +12,22 @@ Main component structure:
 
 ## Routes
 
-* /
+* `/`
   * `Ad`
-  * Multiple `DynamicVideoList`s
+  * Multiple `DynamicVideoList`s (containing `VideoInfoBadges`s)
     * (these display "mini-playlists" based on specific queries, ex: recommended videos, topics, etc.)
+
+* `/signup`
+  * `SessionForm`
+
+* `/signin`
+  * `SessionForm`
+
+* `/feed/trending`
+  * Dynamically generated `VideoInfoBadges`s
+    * (these are components that display video thumbnails and info; can specify different sizes for different views)
+
+* `/feed/subscriptions`
+  * If no subscriptions:
+    * `DynamicVideoList`s
+      * ("mini-playlists" showing default subscription playlists)
