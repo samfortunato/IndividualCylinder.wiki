@@ -56,3 +56,15 @@ Main component structure:
       * `Replies
         * many `Comment`s
   * `DynamicVideoList` (for recommended videos)
+
+* `/upload`
+  * `VideoUploader`
+    * `EditorTabs`
+      * `VideoBasicInfoForm`
+      * `VideoAdvancedInfoForm`
+
+* `/video/:id/edit`
+  * `VideoEditor`
+
+* `/account`
+  * `UserInfoEditForm`
