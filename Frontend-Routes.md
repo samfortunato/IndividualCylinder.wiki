@@ -31,3 +31,28 @@ Main component structure:
   * If no subscriptions:
     * `DynamicVideoList`s
       * ("mini-playlists" showing default subscription playlists)
+
+* `/feed/library`
+  * `DynamicVideoList`s
+  * `UserInfoBadge`
+
+* `/channel/:id`
+  * `ChannelHeader`
+    * `ChannelNav`
+  * `DynamicVideoList`s
+  * `FeaturedChannels`
+  * `UserInfoBadge`
+
+* `/watch?v=(videoId)`
+  * `VideoPlayer`
+  * `VideoInfo`
+    * `LikeBar`
+    * `ShareButton`
+    * `PlaylistSaveButton`
+    * `SubscribeButton`
+  * `Comments`
+    * many `Comment`s
+      * `CommentActions` (like, dislike, reply)
+      * `Replies
+        * many `Comment`s
+  * `DynamicVideoList` (for recommended videos)
