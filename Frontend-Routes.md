@@ -66,7 +66,7 @@ Main component structure:
 * `/video/:id/edit`
   * `VideoEditor`
 
-* `/results?search_query=(searchQuery)
+* `/results?search_query=(searchQuery)`
   * `DynamicVideoList` (filtered for search query)
 
 * `/account`
