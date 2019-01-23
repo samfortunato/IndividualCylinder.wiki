@@ -13,7 +13,6 @@ Main component structure:
 ## Routes
 
 * `/`
-  * `Ad`
   * Multiple `DynamicVideoList`s (containing `VideoInfoBadges`s)
     * (these display "mini-playlists" based on specific queries, ex: recommended videos, topics, etc.)
 
