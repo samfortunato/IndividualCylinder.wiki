@@ -42,7 +42,7 @@ Main component structure:
   * `FeaturedChannels`
   * `UserInfoBadge`
 
-* `/watch?v=(videoId)`
+* `/watch/:id`
   * `VideoPlayer`
   * `VideoInfo`
     * `LikeBar`
@@ -65,7 +65,7 @@ Main component structure:
 * `/video/:id/edit`
   * `VideoEditor`
 
-* `/results?search_query=(searchQuery)`
+* `/results/:query`
   * `DynamicVideoList` (filtered for search query)
 
 * `/account`
