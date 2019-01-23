@@ -1,6 +1,6 @@
 # Features (MVPs)
 
-## 1. Hosted on Heroku (2019/1/21)
+## 1. Hosted on Heroku (2019/1/22)
 
 * Project is hosted on Heroku
 * Is live; can be viewed
