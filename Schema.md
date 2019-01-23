@@ -49,9 +49,9 @@
 |-----------------|-----------|----------------------------------------------|
 | id              | integer   | not null, primary key                        |
 | user_id         | integer   | not null, foreign key (to users)             |
-| like_type       | string    | not null                                     |
-| video_id        | integer   | not null, foreign key (to videos)            |
-| video_was_liked | boolean   | not null; true === liked, false === disliked |
+| likable_id      | integer   | not null, foreign key (to videos or comments)|
+| likable_type    | string    | not null                                     |
+| was_liked       | boolean   | not null; true === liked, false === disliked |
 | created_at      | datetime  | not null                                     |
 | updated_at      | datetime  | not null                                     |
 
