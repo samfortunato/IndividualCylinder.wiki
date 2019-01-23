@@ -5,7 +5,7 @@
 * Project is hosted on Heroku
 * Is live; can be viewed
 
-## 2. User Sign Up and Authorization: (2019/1/22)
+## 2. User Sign Up and Authorization: (2019/1/24)
 
 Users can:
 
