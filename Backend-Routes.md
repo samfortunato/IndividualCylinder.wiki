@@ -62,7 +62,7 @@
   * Get specified playlist
 * `POST /api/playlists`
   * Create a playlist
-* `PATCH /api/playlists`
+* `PATCH /api/playlists/:id`
   * Edit/add to a playlist
 * `DELETE /api/playlist/:id`
   * Delete a playlist
