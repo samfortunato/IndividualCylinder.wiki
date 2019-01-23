@@ -35,8 +35,6 @@
 
 ### `likes`
 
-* `GET /api/likes` (?)
-  * Get all likes (filterable?)
 * `POST /api/likes/:id` (?)
   * "Like"/"dislike" a video/comment
 * `DELETE /api/likes/:id` (?)
