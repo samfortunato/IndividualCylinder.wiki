@@ -7,12 +7,11 @@
 
 ## 2. User Sign Up and Authorization: (2019/1/24)
 
-Users can:
-
-* sign up
-* login
-* execute certain actions if logged in (upload videos, comment, etc.)
-* use a demo login to try out the website
+* User sign up
+* User login
+* Users can execute certain actions if logged in (upload videos, comment, etc.)
+* Users can use a demo login to try out the website
+* BONUS: Randomized user avatar image auto-generated upon registration
 
 ## 3. Upload and View Video (2019/1/25)
 
@@ -21,6 +20,10 @@ Users can:
 * Play videos on their individual show pages
 * Videos can have various metadata, such as description and category
 * Users can delete their own videos
+* BONUS: Video captions
+* BONUS: Show video buffer amount
+* BONUS: Video speed up/slow down
+* BONUS: More non-essential video player animations
 
 ## 4. Comment (2019/1/26)
 
