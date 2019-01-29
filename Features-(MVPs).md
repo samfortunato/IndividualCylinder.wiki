@@ -47,8 +47,10 @@
 * Users can subscribe to specific channels
 * Users can have videos from their subscribed channels appear on their homepage/subscriptions tab
 
-## 7. Search Videos and Channels (2019/2/1)
+## 7. Site Navigation (2019/2/1)
 
+* Sliding sidebar navigation component
+  * Includes subscriptions, playlists, user settings link, and "copyright"
 * Users can type into a search bar to search videos and users
 * Users can search by category
 * Users can search by username
