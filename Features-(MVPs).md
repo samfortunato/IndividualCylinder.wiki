@@ -19,6 +19,7 @@
 * Go to individual video show pages
 * Play videos on their individual show pages
 * Videos can have various metadata, such as description and category
+* Users can edit video metadata
 * Users can delete their own videos
 * BONUS: Video captions
 * BONUS: Show video buffer amount
