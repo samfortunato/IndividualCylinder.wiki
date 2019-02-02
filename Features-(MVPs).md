@@ -60,10 +60,14 @@
 * BONUS: Filter results
 * BONUS: Autocomplete
 
-## 8. Create Playlists(2019/2/4)
+## 8. Create Playlists (2019/2/4)
 
 * Users can create playlists that hold links to videos they chose
 * Playlists can be viewed on the user's channel and on the homepage
 * Users can click on each playlist to expand; click on video thumbnails to watch video
 * Playlists have metadata on each video
 * Users can delete videos from playlists, or add videos to existing playlists
+
+## 9. Production README (2019/2/1)
+
+* Production README with detailed information about the project
