@@ -24,8 +24,6 @@
 | uploader_id    | integer   | not null, indexed, foreign key (to users) |
 | category_id    | integer   | indexed, foreign key (to categories)      |
 | views          | integer   | not null, indexed                         |
-| likes          | integer   | not null                                  |
-| dislikes       | integer   | not null                                  |
 | captions_url   | string    | url to captions file                      |
 | record_date    | datetime  |                                           |
 | license        | string    |                                           |
@@ -64,8 +62,6 @@
 | user_id     | integer   | not null, indexed, foreign key (to users)  |
 | video_id    | integer   | not null, indexed, foreign key (to videos) |
 | body        | text      | not null                                   |
-| upvotes     | integer   | not null                                   |
-| downvotes   | integer   | not null                                   |
 | created_at  | datetime  | not null                                   |
 | updated_at  | datetime  | not null                                   |
 
