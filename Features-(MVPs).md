@@ -29,9 +29,9 @@
 ## 4. Comment (2019/1/26)
 
 * Write comments on any video page
-* Can reply to other comments/other replies
 * Can edit comments
 * Can delete comments
+* BONUS: Can reply to other comments/other replies
 
 ## 5. Like/Dislike Comments and Videos (2019/1/29)
 
